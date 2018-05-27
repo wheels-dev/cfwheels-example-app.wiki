@@ -21,3 +21,23 @@ For each role, you can assign permissions which anyone in that role will inherit
 ## User Permissions
 
 Permissions can also be added per user; so they could be in the `user` role, but could be escalated with certain permissions which they wouldn't usually have for maximum flexibility.
+
+## Checking Permissions in your code
+
+To make a Controller adhere to the central controller permissions system:
+
+```
+controller extends="app.controllers.Controller" {
+  function config(){
+    super.config(restrictaccess=true);
+  }
+}
+```
+
+To check a permission quickly on an ad-hoc basis, use the `hasPermissions()` method:
+
+```
+if(hasPermission("admin.users.edit")){
+  // Do something
+}
+```
