@@ -20,7 +20,7 @@ For each role, you can assign permissions which anyone in that role will inherit
 
 ## User Permissions
 
-Permissions can also be added per user; so they could be in the `user` role, but could be escalated with certain permissions which they wouldn't usually have for maximum flexibility.
+Permissions can also be added per user; so they could be in the `user` role, but could be escalated with certain permissions which they wouldn't usually have for maximum flexibility. User permissions are merged with role permissions in a user's session, and will override a role permission. Note that permission's can't be set to `true` or `false`, so you can't override a role permission with a user permission, only grant additional access.
 
 ## Checking Permissions in your code
 
