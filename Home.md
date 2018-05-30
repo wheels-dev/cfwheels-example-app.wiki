@@ -1,5 +1,3 @@
-Welcome to the cfwheels-example-app wiki!
-
 # CFWheels Example App
 
 This sample application is *not* a complete Content Management System, and is more of a starting point for your own
