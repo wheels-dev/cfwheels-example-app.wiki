@@ -1,18 +1,53 @@
 ## Installation
 
- - Download/Clone Repo
- - Setup a local mySQL database called `exampleapp`
- - In commandbox, ensure you've got the latest version of the cfwheels CLI
- - `$ install cfwheels-cli`
- - Start the server `$ start`
- - You will get an error, that's fine.
- - Add the datasource to `/lucee/admin/server.cfm`
- - Navigate to `http://127.0.0.1:60050/rewrite.cfm?controller=wheels&action=wheels&view=migrate`
- - Select the Migrations Tab
- - Click `Migrate to Latest`
- - Reload the application by visiting `http://127.0.0.1:60050/?reload=true&password=changeme`
+Download/Clone the repo. Unzip to a directory of your choice.
 
-### Recommended
+Setup a local mySQL database called `exampleapp` and ensure you've got a valid user account for it. Locally that's probably `root`.
+
+In [CommandBox](https://www.ortussolutions.com/products/commandbox), ensure you've got the latest version of the cfwheels CLI - this is useful for installing plugins and running unit tests from the commandline.
+ - `$ install cfwheels-cli`
+
+Navigate to the root of the downloaded repo and in commandbox, start the server by running `start`
+
+You will get an error when the site initially loads, that's expected. We need to setup the datasource.
+
+### Adding the datasource
+
+Login to the Lucee Administrator at `/lucee/admin/server.cfm`. As this is your first login, you will need to create a password for the administrator.
+
+![Login](https://cfwheels.org/blog/wp-content/uploads/2018/05/127.0.0.1_61697_lucee_admin_server.cfm_.png)
+
+Select Services > Datasource from the left hand column
+
+![Login Screen](https://cfwheels.org/blog/wp-content/uploads/2018/05/127.0.0.1_61697_lucee_admin_server.cfm-1.png)
+
+Create a new mySQL datasource called `exampleapp`
+
+![Create Datasource](https://cfwheels.org/blog/wp-content/uploads/2018/05/127.0.0.1_61697_lucee_admin_server.cfm_actionservices.datasource-1.png)
+
+Fill in the database credentials
+
+![Database Credentials](https://cfwheels.org/blog/wp-content/uploads/2018/05/127.0.0.1_61697_lucee_admin_server.cfm_actionservices.datasourceaction2create.png)
+
+On saving you should see a green check "OK"
+
+![Ok](https://cfwheels.org/blog/wp-content/uploads/2018/05/127.0.0.1_61697_lucee_admin_server.cfm_actionservices.datasourceverifiedexampleapp.png)
+
+Return to the site root. You'll get another error; again, that's cool. We need to run the database migrations.
+
+### Database Migrations
+
+Navigate to `http://127.0.0.1:60050/rewrite.cfm?controller=wheels&action=wheels&view=migrate`
+
+Select the Migrations Tab
+![Migrations](https://cfwheels.org/blog/wp-content/uploads/2018/05/127.0.0.1_61697_rewrite.cfm_controllerwheelsactionwheelsviewmigratereloadtruePasswordchangeme.png)
+
+Click `Migrate to Latest`
+![Migrations2](https://cfwheels.org/blog/wp-content/uploads/2018/05/127.0.0.1_61697_rewrite.cfm_controllerwheelsactionwheelsviewmigratereloadtruePasswordchangeme-1.png)
+
+Reload the application by visiting `http://127.0.0.1:60050/?reload=true&password=changeme`
+
+### Other Recommended Steps
 
  - In `config/app.cfm`
    - Change `this.name` to something more unique
