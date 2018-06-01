@@ -3,6 +3,7 @@ After running the initial database migrations, three user accounts should be ava
 * admin@domain.com
 * editor@domain.com
 * user@domain.com
+* user2@domain.com
 
 All of them have the password set to `Password123!`
 
