@@ -16,7 +16,11 @@ addLogLine(type="email", message="Email Failed to Send!", severity="danger");
 try {
   // Bad Stuff
 } catch(any err){
-  addLogLine(type="error", message="Ouch, something bad here...", severity="danger", data=err);
+  addLogLine(
+      type="error", 
+      message="Ouch, something bad here...", 
+      severity="danger", 
+      data=err);
 }
 ```
 
