@@ -23,7 +23,34 @@ try {
 * @type Required: Anything you want to group by: i.e, email | database | user | auth | login | flash etc.
 * @message Required: The Message
 * @severity One of info (default) | warning | danger
-* @data Arbitary data to store alongside this log line. will be serialized
+* @data Arbitary data to store alongside this log line. will be serialized. Can be a struct/array etc.
 * @createdBy Username of who fired the log line. Defaults to `anon` or the currently logged in user.
 
 The user's IP is automatically calculated and stored alongside, as is obviously, the timestamp.
+
+### Automatic logging of changed properties
+
+You can turn on automatic logging of model properties on a per model basis. This stores the values of any changed property on a model in the auditlog as extended data.
+
+In your model, turn on logging via `logChanges = true` in your call to `super.config()`:
+
+```
+component extends="Model" {
+  function config() {
+    super.config(logChanges=true);
+    beforeValidation("setIgnoreLogProperties");
+  }
+
+  function setIgnoreLogProperties(){
+    this.ignoreLogProperties = "mySensitiveDataField,passwordHash";
+  }
+}
+```
+
+You can also tell the feature which properties to ignore - this is so you can skip potentially sensitive data, such as passwords etc. Or timestamps which might get automatically triggered, but you don't want to log them.
+
+### Viewing extended log data
+
+If you have permission, the extended log data will be accessible in a modal window which is displayed upon clicking the log message in the log index.
+
+Note: You will need both the `canViewLogData` named permission and also the appropriate controller permission for `admin.auditlogs.show` (or have it inherited from higher up).
