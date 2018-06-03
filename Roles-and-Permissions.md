@@ -14,6 +14,8 @@ Permissions "Cascade" (or inherit for a different term) too, so you could allow 
 
 In addition to the Controller based permissions, there are "Named" permissions which might be much more custom: for instance you might need a permission which dictates whether the User can use a certain feature, like `canDoSomething`; this can be useful is the permission checks you need to run are a bit more complex.
 
+It's recommended to keep your named permissions in camelCase, and also make it a "positive" action: i.e, try and do `canDoThis` as opposed to `canNotDoThis`. Also, the named and controller permissions can interfere, so don't call a named permission `admin` as it might get confused with the global `admin` controller permission.
+
 ## Role Permissions
 
 For each role, you can assign permissions which anyone in that role will inherit. Typically you would have an `admin` who has a single top level permission of `admin` giving them access to everything underneath: but you might have an `editor` who is allowed to modify users, but isn't allowed to give them individual user permissions, hard delete or assume other user accounts. In that case you wouldn't give them the top level `admin` permission, but instead add permissions for each individual action in underneath `admin.users`, thus restricting their access to the more highly powered `assume` action for instance.
@@ -27,7 +29,7 @@ Permissions can also be added per user; so they could be in the `user` role, but
 It's expected that you'd add your own permissions via the database migration system, since this app already uses that.
 Whilst it's an extra step in setting up your protected controllers, it's worth it!
 
-## Checking Permissions in your code
+## Checking Controller Permissions in your code
 
 To make a Controller adhere to the central controller permissions system:
 
@@ -44,5 +46,15 @@ To check a permission quickly on an ad-hoc basis, use the `hasPermissions()` met
 ```
 if(hasPermission("admin.users.edit")){
   // Do something
+}
+```
+ 
+## Checking Named Permissions in your code
+
+Named permissions can be checked in exactly the same way.
+
+```
+if(hasPermission("canDoSomething")){
+  // Do stuff
 }
 ```
