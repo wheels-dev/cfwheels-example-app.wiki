@@ -58,3 +58,7 @@ You can also tell the feature which properties to ignore - this is so you can sk
 If you have permission, the extended log data will be accessible in a modal window which is displayed upon clicking the log message in the log index.
 
 Note: You will need both the `canViewLogData` named permission and also the appropriate controller permission for `admin.auditlogs.show` (or have it inherited from higher up).
+
+### Filtering 
+
+Logs can be filtered by `type` or `severity` and can use an additional search keyword
