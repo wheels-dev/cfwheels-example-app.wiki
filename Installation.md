@@ -52,6 +52,7 @@ Reload the application by visiting `http://127.0.0.1:60050/?reload=true&password
  - In `config/app.cfm`
    - Change `this.name` to something more unique
    - If using HTTPS change `this.sessioncookie.secure` to `true`
+   - Either remove or change the SMTP configuration at the bottom; set to port 25 localhost if running locally.
  - In `config/settings.cfm`
    - Change `reloadPassword` to something unique (and `datasource` name if required)
  - In `events/onapplicationstart.cfm`
