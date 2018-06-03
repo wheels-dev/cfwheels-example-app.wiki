@@ -1,9 +1,10 @@
-After running the initial database migrations, three user accounts should be available:
+After running the initial database migrations, some default user accounts should be available:
 
-* admin@domain.com
+* admin@domain.com 
 * editor@domain.com
 * user@domain.com
 * user2@domain.com
+* user3@domain.com (Pending Verification)
 
 All of them have the password set to `Password123!`
 
