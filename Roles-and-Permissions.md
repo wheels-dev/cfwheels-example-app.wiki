@@ -1,5 +1,7 @@
 There are three default role provided: `admin`,`editor`,`user`. You can easily add more via the web interface.
 
+![Permissions](https://cfwheels.org/blog/wp-content/uploads/2018/06/127.0.0.1_60050_admin_permissions.png)
+
 ## Controller Based Permissions
 
 Any controller which calls `super.config(restrictaccess=true)` uses the central permissions system. The way this system works is by storing a dot notation path to the "controller/action": for example, if you have an `admin` folder, which contains a `Users.cfc`, which in it has an `index` action, this would be represented by `admin.users.index` internally. Any authenticated user which then has that string in their permissions scope is then allowed access.
