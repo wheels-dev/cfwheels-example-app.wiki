@@ -1,0 +1,3 @@
+If you allow it, external users can register.
+
+....
