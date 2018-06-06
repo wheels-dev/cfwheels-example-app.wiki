@@ -1,4 +1,6 @@
-Included is a somewhat rudimentary logging system. It logs the flash, and you can add your own calls to the logging system.
+Included is a simple logging system. It logs the flash, and you can add your own calls to the logging system.
+
+![Logs](https://cfwheels.org/blog/wp-content/uploads/2018/06/127.0.0.1_60050_admin_logs.png)
 
 ### Creating a log entry
 
@@ -33,6 +35,8 @@ try {
 The user's IP is automatically calculated and stored alongside, as is obviously, the timestamp.
 
 ### Automatic logging of changed properties
+
+![Changed Prop](https://cfwheels.org/blog/wp-content/uploads/2018/06/127.0.0.1_60050_admin_logs-1.png)
 
 You can turn on automatic logging of model properties on a per model basis. This stores the values of any changed property on a model in the auditlog as extended data.
 
