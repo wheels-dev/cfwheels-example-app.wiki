@@ -9,7 +9,15 @@ In [CommandBox](https://www.ortussolutions.com/products/commandbox), ensure you'
 
 Navigate to the root of the downloaded repo and in commandbox, start the server by running `start`
 
-You will get an error when the site initially loads, that's expected. We need to setup the datasource.
+You will get an error when the site initially loads, that's expected. We need to create a database and setup the datasource.
+
+### Creating a database
+
+The example app is currently only compatible with MySQL. To create a new schema using the MySQL command line, run the following command:
+
+ - `mysql> CREATE DATABASE exampleapp`;  
+
+You could also use a GUI, e.g. [MySQL Workbench](https://dev.mysql.com/downloads/workbench/)
 
 ### Adding the datasource
 
