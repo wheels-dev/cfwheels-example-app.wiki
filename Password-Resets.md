@@ -9,3 +9,9 @@ Only verified accounts can create password resets. This is to prevent confusion/
 ## Email Templates
 
 The password reset email templates can be found in `/views/emails/`
+
+## Administrators forcing a password reset
+
+If an administrator sets a new random password to a user via the "Reset Password" feature in the main user management index, then the users account will a) have a new password set (obvs) and b) have the `passwordchangerequired` flag set on their account. 
+
+Once that user logs in, they will have a session based flag set which will force all requests to the account password reset screen: they can still logout which will cancel this behaviour, but they will be forced to reset if they want to get anywhere further in the application.
