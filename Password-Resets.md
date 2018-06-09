@@ -8,7 +8,7 @@ Only verified accounts can create password resets. This is to prevent confusion/
 
 ## Email Templates
 
-The password reset email templates can be found in `/views/emails/`
+The password reset email templates can be found in `/views/emails/` - you'll notice there's both an HTML and plain text version. Don't forget to update the corresponding versions when you make a change.
 
 ## Administrators forcing a password reset
 
