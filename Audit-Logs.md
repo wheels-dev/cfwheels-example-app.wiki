@@ -74,4 +74,4 @@ Note: You will need both the `canViewLogData` named permission and also the appr
 
 ### Filtering 
 
-Logs can be filtered by `type` or `severity` and can use an additional search keyword
+Logs can be filtered by `type`, `severity`, createdAt Date, and can use an additional search keyword
