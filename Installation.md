@@ -7,7 +7,7 @@ Setup a local mySQL database called `exampleapp` and ensure you've got a valid u
 In [CommandBox](https://www.ortussolutions.com/products/commandbox), ensure you've got the latest version of the cfwheels CLI - this is useful for installing plugins and running unit tests from the commandline.
  - `$ install cfwheels-cli`
 
-Navigate to the root of the downloaded repo and in commandbox, start the server by running `start`
+Navigate to the root of the downloaded repo and in commandbox, start the server by running `start`. Lucee 5 will be started by default. If you require Adobe Coldfusion 2016, you can use `start exampleappACF` which will load an alternative json file in the site root. Note: ACF will run on `127.0.0.1:60051`, where as the lucee version will run on `127.0.0.1:60050` so you can run them concurrently if you want. The following instructions are for the Lucee version.
 
 You will get an error when the site initially loads, that's expected. We need to create a database and setup the datasource.
 
