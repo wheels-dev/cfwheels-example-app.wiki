@@ -24,11 +24,20 @@ try {
       severity="danger", 
       data=err);
 }
+
+// Another example
+ myData = [
+   "one", "two", "three"
+ ];
+  addLogLine(
+      type="database", 
+      message="Some Logging Info",  
+      data=myData);
 ```
 
 * @type Required: Anything you want to group by: i.e, email | database | user | auth | login | flash etc.
 * @message Required: The Message
-* @severity One of info (default) | warning | danger
+* @severity One of info (default) | success | warning | danger
 * @data Arbitary data to store alongside this log line. will be serialized. Can be a struct/array etc.
 * @createdBy Username of who fired the log line. Defaults to `anon` or the currently logged in user.
 
