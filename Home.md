@@ -5,4 +5,4 @@ applications; it aims to demonstrate some of the framework's features such as Da
 
 ## Changelog
 
-See https://github.com/neokoenig/cfwheels-example-app/blob/master/CHANGELOG.md
+See https://github.com/cfwheels/cfwheels-example-app/blob/master/CHANGELOG.md
