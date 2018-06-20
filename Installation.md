@@ -36,7 +36,7 @@ You could also use a GUI, e.g. [MySQL Workbench](https://dev.mysql.com/downloads
 
 ### Adding the datasource
 
-Login to the Lucee Administrator at `/lucee/admin/server.cfm`. As this is your first login, you will need to create a password for the administrator.
+Login to the Lucee Administrator at `/lucee/admin/server.cfm`. As this is your first login, you will need to create a password for the administrator. Note, if you're logging into `/CFIDE/administrator`, the default password for the admin is `commandbox`.
 
 ![Login](https://cfwheels.org/blog/wp-content/uploads/2018/05/127.0.0.1_61697_lucee_admin_server.cfm_.png)
 
