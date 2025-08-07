@@ -5,7 +5,7 @@
 In [CommandBox](https://www.ortussolutions.com/products/commandbox), ensure you've got the latest version of the cfwheels CLI - this is useful for installing plugins and running unit tests from the commandline.
 
 ```
-$ install cfwheels-cli
+$ install wheels-cli
 ```
 
 Then simply create a directory, and run the install command:
@@ -134,7 +134,7 @@ Click `Migrate to Latest`
 Reload the application by visiting `http://127.0.0.1:8080/?reload=true&password=changeme`
 
 ### Other Recommended Steps
-
+ - Copy .env from .env.example and update the configurations.
  - In `config/app.cfm`
    - Change `this.name` to something more unique
    - If using HTTPS change `this.sessioncookie.secure` to `true`
